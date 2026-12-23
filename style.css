@@ -1,0 +1,15 @@
+#p1
+{
+
+    direction: ltr;
+
+
+}
+
+#p2{
+    direction: rtl;
+}
+#p{
+    direction: rtl;
+    unicode-bidi: bidi-override;
+}
