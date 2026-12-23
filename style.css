@@ -1,15 +1,15 @@
-#p1
-{
-
-    direction: ltr;
-
-
+url("images/img1.webp")url("images/img1.webp")img.a{
+    vertical-align: baseline;
 }
-
-#p2{
-    direction: rtl;
+img.b{
+    vertical-align: text-top;
 }
-#p{
-    direction: rtl;
-    unicode-bidi: bidi-override;
+img.c{
+    vertical-align: text-bottom;
+}
+img.d{
+    vertical-align: sub;
+}
+img.e{
+    vertical-align: super;
 }
