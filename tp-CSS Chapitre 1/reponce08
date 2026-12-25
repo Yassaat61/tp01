@@ -1,0 +1,2 @@
+1. La différence entre #p3 et #p4 : #p3 affiche le texte de droite à gauche, tandis que #p4 inverse l’ordre des caractères grâce à bidi-override.
+2. Parce que direction: rtl change uniquement le sens de lecture, sans inverser l’ordre des caractères.

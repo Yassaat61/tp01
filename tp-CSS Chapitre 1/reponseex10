@@ -1,0 +1,3 @@
+1. La couleur orange gagne, car le sélecteur d'identifiant `#sel` a une spécificité plus forte que le sélecteur de classe `.impaire`.
+
+2. En remplaçant impaire par paire, la ligne MANSOURI devient bleu clair au lieu de jaune clair.

@@ -1,0 +1,2 @@
+1. La valeur par défaut de vertical-align est baseline.
+2. text-align: justify aligne le texte sur les deux marges, mais la dernière ligne reste alignée à gauche.

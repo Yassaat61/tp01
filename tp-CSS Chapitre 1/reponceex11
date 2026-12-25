@@ -1,0 +1,3 @@
+1. « M104 » est vert car c'est un descendant de menu, mais pas un enfant direct : seule la règle .menu li  s'applique. Les autres sont des enfants directs, donc .menu > li (même spécificité, écrite après) les colore en **bleu**.
+
+2. Le premier paragraphe est surligné (`h3 + p` : voisin direct). **Les deux paragraphes sont orange** (`h3 ~ p` : tous les voisins qui suivent `h3`).

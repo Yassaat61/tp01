@@ -1,0 +1,3 @@
+1. Les unités qui dépendent de la fenêtre sont `vw`, `vh`, `vmin` et `vmax`. (`px` et `rem` n'en dépendent pas.)
+
+2. Quand on réduit la fenêtre, **le header, la section hero, les deux services et le footer** s'adaptent, ainsi que les arrondis. La zone arabe (`.rtl-demo`) s'adapte aussi en largeur, comme tout bloc. La taille du texte ne change pas.

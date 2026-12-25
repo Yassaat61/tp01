@@ -1,0 +1,2 @@
+1. Le navigateur utilise une police de secours si le nom du fichier .ttf est incorrect ou si la police est introuvable.
+2. Si « Helvetica Neue » n’est pas installée, le navigateur utilise la première police disponible dans la liste, ici Helvetica, puis sans-serif.
