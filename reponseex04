@@ -1,0 +1,2 @@
+1. Les tailles de div, p et span changent. La taille de p.racine reste fixe.
+2. Le paragraphe .racine devient 30px.

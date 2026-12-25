@@ -1,0 +1,12 @@
+html { font-size: 30px; }
+div { font-size: 15px; }
+div p {
+font-size: 1.2em; /* 1.2 x 20 = 24px */
+}
+div p span {
+font-size: 1.5em; color: #e74c3c;
+/* 1.5 x 24 = 36px */
+}
+div p.racine {
+font-size: 2rem; color: #0b6fbf; /* 2 x 10 = 20px */
+}
