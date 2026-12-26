@@ -1,0 +1,103 @@
+ * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Police générale de la page */
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background-color: #f4f6f8;
+      overflow-x: hidden; /* évite le défilement horizontal dû à 100vw */
+    }
+
+    /* En-tête */
+    header {
+      width: 100vw;
+      height: 12vh;
+      background-color: #0b6fbf;
+      color: #ffffff;
+      border-radius: 1vmin;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: clamp(1.2rem, 5vmin, 2.2rem);
+    }
+
+    /* Section hero */
+    .hero {
+      width: 90vw;
+      height: 40vh;
+      margin: 3vh auto;
+      padding: 2vh 3vw;
+      background-color: #ffffff;
+      color: #0b6fbf;
+      border-radius: 2vmin;
+      display: flex;
+      flex-direction: column;
+      justify-content: safe center;
+      align-items: center;
+      gap: 2vh;
+      text-align: center;
+      overflow-y: auto; /* utile sur les petits écrans */
+    }
+
+    .hero h2 {
+      font-size: clamp(1.3rem, 3vw, 1.8rem);
+    }
+
+    .hero p {
+      font-size: clamp(1rem, 2vw, 1.4rem);
+    }
+
+    /* Blocs service */
+    .service {
+      width: 80vmin;
+      height: 15vh;
+      margin: 2vh auto;
+      padding: 1.5vh 3vmin;
+      background-color: #e6f2ff;
+      color: #0b6fbf;
+      border-radius: 1.5vmin;
+      text-align: left;
+      overflow-y: auto;
+    }
+
+    .service h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .service p {
+      font-size: 1rem;
+    }
+
+    /* Démonstration droite à gauche */
+    .rtl-demo {
+      width: 80vmin;
+      margin: 3vh auto;
+      padding: 2vh 3vmin;
+      background-color: #fff8e6;
+      color: #c67b00;
+      border-radius: 1vmax;
+      font-size: 1.3rem;
+      direction: rtl;
+      unicode-bidi: bidi-override;
+    }
+
+    /* Pied de page */
+    footer {
+      width: 100vw;
+      height: 10vh;
+      background-color: #0b6fbf;
+      color: #ffffff;
+      border-radius: 1vmin;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
