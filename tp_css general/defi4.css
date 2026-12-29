@@ -1,0 +1,36 @@
+:root {
+    --eau: #0b6fbf;
+}
+
+h2 {
+    color: var(--eau);
+}
+
+.intro {
+    width: 420px;
+}
+
+.intro::first-letter {
+    font-size: 3em;
+    font-weight: bold;
+    color: var(--eau);
+}
+
+.intro::first-line {
+    font-weight: bold;
+}
+
+p[lang="ar"] {
+    direction: rtl;
+    font-size: 24px;
+    color: green;
+    width: 420px; 
+.geste::before {
+    content: "Geste : ";
+    color: green;
+}
+
+.geste::after {
+    content: " (dès aujourd’hui)";
+    color: var(--eau);
+}

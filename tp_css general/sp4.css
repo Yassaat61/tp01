@@ -1,0 +1,42 @@
+
+:root {
+    --principale: #1f4e79;
+    --accent: #2e7d32;
+}
+
+h1, h3 {
+    color: var(--principale);
+}
+
+h1 + p::first-letter {
+    font-size: 3em;
+    font-weight: bold;
+    color: var(--principale);
+}
+
+h1 + p::first-line {
+    font-weight: bold;
+}
+
+
+p:lang(ar) {
+    direction: rtl;
+    font-size: 24px;
+    color: var(--accent);
+}
+
+
+h3::before {
+    content: "► ";
+    color: var(--accent);
+}
+
+
+a {
+    color: var(--principale);
+}
+
+a::after {
+    content: " (nous écrire)";
+    color: var(--accent);
+}
