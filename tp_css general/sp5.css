@@ -1,0 +1,33 @@
+h1 {
+    font-size: 36px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+    color: #0b3d6e;
+}
+
+.intro {
+    line-height: 30px;
+    word-spacing: 4px;
+    text-indent: 40px;
+}
+
+.nom {
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+.ancien {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.nouveau {
+    font-weight: bold;
+    font-size: 20px;
+    color: #c0392b;
+}
+
+.adresse {
+    white-space: pre-wrap;
+}

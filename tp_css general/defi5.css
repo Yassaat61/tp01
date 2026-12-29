@@ -1,0 +1,36 @@
+h1, p {
+    width: 460px;
+}
+
+h1 {
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 5px;
+    color: #0b3d6e;
+}
+
+.ref {
+    font-variant: small-caps;
+    font-style: italic;
+    text-align: right;
+}
+
+.corps {
+    text-align: justify;
+    text-indent: 40px;
+    line-height: 28px;
+}
+
+.date {
+    text-align: center;
+    font-weight: bold;
+    word-spacing: 10px;
+    color: #c0392b;
+    text-decoration: underline;
+}
+
+.date span {
+    color: gray;
+    font-weight: normal;
+    text-decoration: line-through;
+}
